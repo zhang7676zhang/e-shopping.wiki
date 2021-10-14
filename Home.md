@@ -1,6 +1,7 @@
 Welcome to the e-shopping wiki!
 
-Salute:
+
+
 # Group Meeting Report
 ## Notice of Meeting and Agenda
 **Date**: Sep.28
@@ -14,38 +15,38 @@ Sponsor|Rex|Name of Group|Group 28
 **Absent:** No one
 **Please bring:** Laptop, notebook,pen
 **Agenda items:** 
-     1. Page design issues 
-                                2. Software icon design 
-                                3.Money flow problem
+     1. Design homepage
+     2. Design personas
+      3.Beauty webpage
 ## Minutes
-**Agenda Item 1:** Page design issues
-**Presenter:** Danyao Xu
-**Discussion**: people will always be tired of a lot of text, medium sized images are the most suitable layout.
-**Conclusions:** Put the medium sized images.
+**Agenda Item 1:** Design homepage
+**Presenter:** Rex
+**Discussion**: Homepage is the most important page of the whole weisite ,so how to design it is significant
+**Conclusions:** Rational layout planning
 Action items|Person responsible|Deadline
 ------------|------------------|------------------------
-Check the pages’ images|Xiaoxiao Gui|Oct.7 15:30
-Ensure daily progress|Danyao Xu|Oct.7 15:30
-Modify background program|Youyang Yue|Oct.7 15:30
+Write the pages’ code|Rex|Oct.8 18:30
+looking for pictures|leon|Oct.8 18:30
+design interactive button|Rain|Oct.8 19:30
 -----------------------------------------------------------------------------------------
-**Agenda Item 2:** Software icon design
-**Presenter:** Dai Yi
-**Discussion:** An attractive and characteristic icon is the first step to software success.
-**Conclusions:** Design an attractive icon.
+**Agenda Item 2:** Design personas
+**Presenter:** Virgil
+**Discussion:** The appropriate personas is nessary
+**Conclusions:** Design personas and there postion
 Action items|Person responsible|Deadline
 ---------------|----------------------|--------------------
-Looking for the designer|Danyao Xu|Oct.1 8:00
-Check the progress|Yi Dai|Oct.7 8:00
-Modify background program |Youyang Yue|Oct.17 8:00
+Looking for the character|Leon|Oct.3 15:00
+Summary data|Rex|Oct.6 8:00
+Modify personas |Virgil|Oct.9 8:00
 -------------------------------------------------------------------------------------------
-**Agenda Item 3:** Money flow problem
-**Presenter:** Xiaoxiao Gui
-**Discussion:** Adequate funding is the key to software development.
-**Conclusions:** Looking for a sponsor.
+**Agenda Item 3:** Beauty webpage
+**Presenter:** Rain
+**Discussion:** how to make the website more advanced
+**Conclusions:** find some pictures to decorate
 Action items|Person responsible|Deadline
 ----------------|-----------------------|---------------
-Conduct s business invitation|Xiaoxiao Gui|Oct.17 17:00
-Check the list|Enter person responsible here|Oct.10 17:00
-Make investment promotion documents|Yi Dai|Oct10 8:00
+looking for pictures|Rex|Oct.17 17:30
+check the pictures|virgil|Oct.10 17:30
+finish the webpage beauty|leon|Oct10 19:00
 
 ## Other Informa
